@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "applicationId": "com.digitalpersona.uareu.UareUSampleJava",
+  "variantType": "BASE_APK",
+  "elements": [
+    {
+      "outputType": {
+        "type": "PROCESSED_RES"
+      },
+      "apkData": {
+        "type": "MAIN",
+        "splits": [],
+        "versionCode": 321,
+        "versionName": "3.2.1",
+        "outputFile": "UareUSampleJavaV320_New-debug.apk",
+        "fullName": "debug",
+        "baseName": "debug",
+        "dirName": ""
+      },
+      "path": "resources-debug.ap_",
+      "properties": {
+        "packageId": "com.digitalpersona.uareu.UareUSampleJava",
+        "split": "",
+        "minSdkVersion": "21"
+      }
+    }
+  ]
+}

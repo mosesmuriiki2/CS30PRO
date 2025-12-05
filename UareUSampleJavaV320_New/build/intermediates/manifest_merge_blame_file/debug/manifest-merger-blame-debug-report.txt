@@ -1,0 +1,198 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.digitalpersona.uareu.UareUSampleJava"
+4    android:versionCode="321"
+5    android:versionName="3.2.1" >
+6
+7    <uses-sdk android:minSdkVersion="21" />
+7-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+8
+9    <uses-feature
+9-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:8:5-10:35
+10        android:name="android.hardware.usb.host"
+10-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:9:9-49
+11        android:required="true" />
+11-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:10:9-32
+12
+13    <uses-permission android:name="android.hardware.usb.host" />
+13-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:12:5-65
+13-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:12:22-62
+14    <uses-permission android:name="android.hardware.usb.accessory" />
+14-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:13:5-70
+14-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:13:22-67
+15    <uses-permission android:name="android.permission.CAMERA" />
+15-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:15:5-65
+15-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:15:22-62
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:16:5-67
+16-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:16:22-64
+17    <!-- 读写权限 -->
+18    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+18-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:18:5-81
+18-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:18:22-78
+19    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+19-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:19:5-80
+19-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:19:22-77
+20
+21    <application
+21-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:21:5-106:19
+22        android:allowBackup="true"
+22-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:22:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:22:18-86
+24        android:debuggable="true"
+25        android:icon="@drawable/logo"
+25-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:23:9-38
+26        android:label="@string/app_name"
+26-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:24:9-41
+27        android:testOnly="true" >
+28        <activity
+28-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:25:9-37:20
+29            android:name="com.digitalpersona.uareu.UareUSampleJava.UareUSampleJava"
+29-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:26:13-84
+30            android:configChanges="keyboardHidden|orientation|screenSize"
+30-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:27:13-74
+31            android:exported="true"
+31-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:28:13-36
+32            android:label="@string/app_name"
+32-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:30:13-45
+33            android:screenOrientation="portrait" >
+33-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:29:13-49
+34            <intent-filter>
+34-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:32:13-35:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:33:17-69
+35-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:33:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+37-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+38            </intent-filter>
+39        </activity>
+40        <activity
+40-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:38:9-53:20
+41            android:name="com.digitalpersona.uareu.UareUSampleJava.GetReaderActivity"
+41-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:39:13-86
+42            android:configChanges="keyboardHidden|orientation|screenSize"
+42-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:40:13-74
+43            android:label="@string/app_name" >
+43-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:41:13-45
+44            <intent-filter>
+44-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+45-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+46            </intent-filter>
+47            <intent-filter>
+47-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:46:13-48:29
+48                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+48-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:47:17-90
+48-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:47:25-87
+49            </intent-filter>
+50
+51            <meta-data
+51-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:50:13-52:57
+52                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+52-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:51:17-79
+53                android:resource="@xml/device_filter" />
+53-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:52:17-54
+54        </activity>
+55        <activity
+55-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:54:9-61:20
+56            android:name="com.digitalpersona.uareu.UareUSampleJava.GetCapabilitiesActivity"
+56-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:55:13-92
+57            android:configChanges="keyboardHidden|orientation|screenSize"
+57-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:56:13-74
+58            android:label="@string/app_name" >
+58-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:57:13-45
+59            <intent-filter>
+59-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+60-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+61            </intent-filter>
+62        </activity>
+63        <activity
+63-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:62:9-69:20
+64            android:name="com.digitalpersona.uareu.UareUSampleJava.CaptureFingerprintActivity"
+64-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:63:13-95
+65            android:configChanges="keyboardHidden|orientation|screenSize"
+65-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:64:13-74
+66            android:label="@string/app_name" >
+66-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:65:13-45
+67            <intent-filter>
+67-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+68-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+69            </intent-filter>
+70        </activity>
+71        <activity
+71-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:70:9-77:20
+72            android:name="com.digitalpersona.uareu.UareUSampleJava.StreamImageActivity"
+72-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:71:13-88
+73            android:configChanges="keyboardHidden|orientation|screenSize"
+73-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:72:13-74
+74            android:label="@string/app_name" >
+74-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:73:13-45
+75            <intent-filter>
+75-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+76                <category android:name="android.intent.category.LAUNCHER" />
+76-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+76-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+77            </intent-filter>
+78        </activity>
+79        <activity
+79-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:78:9-85:20
+80            android:name="com.digitalpersona.uareu.UareUSampleJava.EnrollmentActivity"
+80-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:79:13-87
+81            android:configChanges="keyboardHidden|orientation|screenSize"
+81-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:80:13-74
+82            android:label="@string/app_name" >
+82-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:81:13-45
+83            <intent-filter>
+83-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+84                <category android:name="android.intent.category.LAUNCHER" />
+84-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+84-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+85            </intent-filter>
+86        </activity>
+87        <activity
+87-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:86:9-93:20
+88            android:name="com.digitalpersona.uareu.UareUSampleJava.VerificationActivity"
+88-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:87:13-89
+89            android:configChanges="keyboardHidden|orientation|screenSize"
+89-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:88:13-74
+90            android:label="@string/app_name" >
+90-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:89:13-45
+91            <intent-filter>
+91-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+92                <category android:name="android.intent.category.LAUNCHER" />
+92-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+92-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+93            </intent-filter>
+94        </activity>
+95        <activity
+95-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:94:9-101:20
+96            android:name="com.digitalpersona.uareu.UareUSampleJava.IdentificationActivity"
+96-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:95:13-91
+97            android:configChanges="keyboardHidden|orientation|screenSize"
+97-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:96:13-74
+98            android:label="@string/app_name" >
+98-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:97:13-45
+99            <intent-filter>
+99-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+100                <category android:name="android.intent.category.LAUNCHER" />
+100-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+100-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+101            </intent-filter>
+102        </activity>
+103        <activity
+103-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:103:9-105:51
+104            android:name="com.digitalpersona.uareu.UareUSampleJava.CompareActivity"
+104-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:104:13-44
+105            android:label="Capture And Compare" />
+105-->/home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:105:13-48
+106    </application>
+107
+108</manifest>

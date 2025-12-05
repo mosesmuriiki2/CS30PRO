@@ -1,0 +1,63 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+apply plugin: 'com.android.application'
+
+buildscript {
+    repositories {
+	 mavenCentral() 
+         google() 
+         jcenter()   
+    }
+}
+
+android {
+    compileSdkVersion 28
+    buildToolsVersion '28.0.3'
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            resources.srcDirs = ['src']
+            aidl.srcDirs = ['src']
+            renderscript.srcDirs = ['src']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+            jniLibs.srcDirs = ['libs']
+        }
+    }
+    buildTypes {
+        debug {
+            debuggable true
+            jniDebuggable true
+        }
+        release {
+            debuggable true
+            jniDebuggable true
+        }
+    }
+    defaultConfig {
+        minSdkVersion 21
+
+        //add by liuhao 20200228
+        /*
+        * Support 3 arm architectures :  "armeabi" , "armeabi-v7a" , "arm64-v8a"
+        */
+        ndk {
+            abiFilters  "armeabi" ////"armeabi","armeabi-v7a","arm64-v8a"
+        }
+    }
+    productFlavors {
+    }
+
+    dependencies {
+       //implementation fileTree(dir: 'libs', include: ['*.aar'])
+        //implementation 'com.android.support:support-v4:25+'
+
+        //add by liuhao 20200228
+        implementation files('libs\\dpuareu.jar')
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.0.2'
+}
+

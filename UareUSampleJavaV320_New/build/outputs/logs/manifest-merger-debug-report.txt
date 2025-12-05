@@ -1,0 +1,186 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+MERGED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/8d8e497d6d7231803e0ee9d69552d2d9/versionedparcelable-1.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/4c11b64b17393503fdf5a05731e7c833/lifecycle-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:1-107:12
+	package
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:4:5-55
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+	android:versionName
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:6:5-32
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:3:5-51
+	xmlns:android
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:5:5-30
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+uses-feature#android.hardware.usb.host
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:8:5-10:35
+	android:required
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:10:9-32
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:9:9-49
+uses-permission#android.hardware.usb.host
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:12:5-65
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:12:22-62
+uses-permission#android.hardware.usb.accessory
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:13:5-70
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:13:22-67
+uses-permission#android.permission.CAMERA
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:15:5-65
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:15:22-62
+uses-permission#android.permission.INTERNET
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:16:5-67
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:16:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:18:5-81
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:18:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:19:5-80
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:19:22-77
+application
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:21:5-106:19
+MERGED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:22:5-89
+MERGED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:22:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/8d8e497d6d7231803e0ee9d69552d2d9/versionedparcelable-1.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/8d8e497d6d7231803e0ee9d69552d2d9/versionedparcelable-1.0.0/AndroidManifest.xml:22:5-23:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:22:18-86
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:24:9-41
+	android:icon
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:23:9-38
+	android:allowBackup
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:22:9-35
+activity#com.digitalpersona.uareu.UareUSampleJava.UareUSampleJava
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:25:9-37:20
+	android:screenOrientation
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:29:13-49
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:30:13-45
+	android:exported
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:28:13-36
+	tools:ignore
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:31:13-53
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:27:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:26:13-84
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:32:13-35:29
+action#android.intent.action.MAIN
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:33:17-69
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:33:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:17-77
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:34:27-74
+activity#com.digitalpersona.uareu.UareUSampleJava.GetReaderActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:38:9-53:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:41:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:40:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:39:13-86
+intent-filter#category:name:android.intent.category.LAUNCHER
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:42:13-44:29
+intent-filter#action:name:android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:46:13-48:29
+action#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:47:17-90
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:47:25-87
+meta-data#android.hardware.usb.action.USB_DEVICE_ATTACHED
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:50:13-52:57
+	android:resource
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:52:17-54
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:51:17-79
+activity#com.digitalpersona.uareu.UareUSampleJava.GetCapabilitiesActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:54:9-61:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:57:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:56:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:55:13-92
+activity#com.digitalpersona.uareu.UareUSampleJava.CaptureFingerprintActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:62:9-69:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:65:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:64:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:63:13-95
+activity#com.digitalpersona.uareu.UareUSampleJava.StreamImageActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:70:9-77:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:73:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:72:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:71:13-88
+activity#com.digitalpersona.uareu.UareUSampleJava.EnrollmentActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:78:9-85:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:81:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:80:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:79:13-87
+activity#com.digitalpersona.uareu.UareUSampleJava.VerificationActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:86:9-93:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:89:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:88:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:87:13-89
+activity#com.digitalpersona.uareu.UareUSampleJava.IdentificationActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:94:9-101:20
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:97:13-45
+	android:configChanges
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:96:13-74
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:95:13-91
+activity#com.digitalpersona.uareu.UareUSampleJava.CompareActivity
+ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:103:9-105:51
+	android:label
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:105:13-48
+	android:name
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml:104:13-44
+uses-sdk
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+MERGED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.0.2] /home/psd/.gradle/caches/transforms-2/files-2.1/fd5618f0cb0d033a81eed9c867f7bba1/core-1.0.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/8d8e497d6d7231803e0ee9d69552d2d9/versionedparcelable-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/8d8e497d6d7231803e0ee9d69552d2d9/versionedparcelable-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/4c11b64b17393503fdf5a05731e7c833/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.0.0] /home/psd/.gradle/caches/transforms-2/files-2.1/4c11b64b17393503fdf5a05731e7c833/lifecycle-runtime-2.0.0/AndroidManifest.xml:20:5-44
+INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+		ADDED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
+		INJECTED from /home/psd/Downloads/UareU_Demo_V32x_New_Sdk-20200407/UareU_Demo_V320_New/UareUSampleJavaV320_New/AndroidManifest.xml
